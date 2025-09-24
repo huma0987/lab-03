@@ -1,0 +1,77 @@
+/* === Uniform dark theme + clean navbar === */
+
+/* Page colors */
+body {
+  background: black;        /* dark page background */
+  color: #e9e9e9;           /* default text color */
+  margin: 0;
+  text-align: center;       /* 👈 center text */
+  display: flex;            /* 👈 use flexbox */
+  flex-direction: column;   /* 👈 stack vertically */
+  align-items: center;      /* 👈 center horizontally */
+}
+
+/* Headings */
+h1, h2, h3 {
+  color: #ffffff;
+  text-align: center;       /* 👈 center headings */
+}
+
+/* “Hi, I’m Huma Ejaz.” line */
+.hero .lead {
+  color: #ffffff;
+  text-align: center;       /* 👈 center hero text */
+}
+
+/* NAVBAR */
+nav.primary {
+  background: #0f0f10;        
+  backdrop-filter: none;
+  width: 100%;               /* 👈 navbar spans full width */
+}
+
+/* horizontal menu */
+nav.primary ul {
+  list-style: none;
+  margin: 0 auto;           /* 👈 center the ul inside nav */
+  padding: 16px 24px;
+  display: flex;
+  gap: 32px;
+  align-items: center;
+  justify-content: center;  /* 👈 center items horizontally */
+}
+
+/* items */
+nav.primary li { margin: 0; }
+
+/* links */
+nav.primary a {
+  color: #e9e9e9;
+  text-decoration: none;
+  background: none;
+  border-radius: 0;
+  padding: 8px 0;
+}
+
+
+/* === Gallery Styles === */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;           /* allow images to wrap on smaller screens */
+  gap: 16px;                 /* spacing between images */
+  justify-content: center;   /* center all images */
+  margin-top: 20px;
+}
+
+.gallery img {
+  width: 250px;              /* set uniform width */
+  height: 200px;             /* set uniform height */
+  object-fit: cover;         /* crop image to fit without distortion */
+  border-radius: 8px;        /* rounded corners */
+  transition: transform 0.3s ease;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);    /* zoom effect on hover */
+}
+
